@@ -1,0 +1,78 @@
+/* .register-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #00172a, #00345a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.register-box {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid #2a79ff;
+  padding: 25px;
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  text-align: center;
+}
+
+.register-box h1 {
+  color: white;
+  margin-bottom: 8px;
+}
+
+.register-box p {
+  color: #c7c7c7;
+  margin-bottom: 20px;
+}
+
+.register-box label {
+  display: block;
+  text-align: left;
+  color: #d4d4d4;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.register-box input {
+  width: 100%;
+  padding: 10px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid #5a9bff;
+  border-radius: 6px;
+  outline: none;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.register-box input::placeholder {
+  color: #8d8d8d;
+}
+
+.register-box button {
+  width: 100%;
+  padding: 10px;
+  background: #2a79ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-box button:hover {
+  background: #1f5ed1;
+}
+
+.login-link {
+  margin-top: 15px;
+  color: #cfcfcf;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #4da6ff;
+} */
